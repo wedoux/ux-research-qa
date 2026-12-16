@@ -129,6 +129,13 @@ against a growing evidence base, with a UI built around showing its work. If thi
 skill is useful for a single QA pass, SprintZero is the next step up for running this
 process as part of an ongoing research practice.
 
+## Credits
+
+The belief register and study record were inspired by Meena Kothandaraman's work on
+helping teams agree on what they know before research starts. The wording and the
+checks are this project's own. The four readout questions draw on Guba (1981); see
+[`references/principles.md`](references/principles.md).
+
 ## License
 
 [MIT](LICENSE)
