@@ -138,6 +138,10 @@ sources and confidence or belief in that knowledge prior to addressing a researc
 learning objective. More information on this framework can be found at
 https://medium.com/twig-fish/ncredible-research-positioning-the-power-and-potential-of-research-using-a-reflection-and-5373adc371c0.
 
+I learned the framework at the full-day workshop "Leveraging a Strategic Research
+Framework", led by Meena Kothandaraman at
+[UXLx, Lisbon, May 2023](https://www.ux-lx.com/2023/speakers/meena-kothandaraman.html#workshop).
+
 The four readout questions draw on Guba (1981); see
 [`references/principles.md`](references/principles.md).
 
