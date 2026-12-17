@@ -131,9 +131,14 @@ process as part of an ongoing research practice.
 
 ## Credits
 
-The belief register and study record were inspired by Meena Kothandaraman's work on
-helping teams agree on what they know before research starts. The wording and the
-checks are this project's own. The four readout questions draw on Guba (1981); see
+The belief register and study record were inspired by twig+fish research practice's
+Phase 1 Alignment/NCredible Workshop. Meena Kothandaraman and Zarla Ludin crafted a
+framework to help teams openly discuss and align on existing knowledge, knowledge
+sources and confidence or belief in that knowledge prior to addressing a research
+learning objective. More information on this framework can be found at
+https://medium.com/twig-fish/ncredible-research-positioning-the-power-and-potential-of-research-using-a-reflection-and-5373adc371c0.
+
+The four readout questions draw on Guba (1981); see
 [`references/principles.md`](references/principles.md).
 
 ## License
