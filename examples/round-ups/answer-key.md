@@ -1,0 +1,17 @@
+# Answer key: Round-ups test dataset
+
+The traps planted in input.md, written before the skill was run. The skill never saw this file. Open it after you have read the readout, if you want to judge the skill for yourself.
+
+| Finding | Planted trap | Expected result |
+|---|---|---|
+| F1 | Headline misframes the problem as trust. 5 of 8 interviews point to timing and low balances (F6); only 2 cite trust (INT-02, INT-07). "Most customers abandon ... within the first month" generalises 2 interviewees to all customers, and the study only recruited people who turned it off. It restates B-01 (high, authority). "Leadership confirmed" is borrowed conviction. INT-06 is filed as a counter-signal but never argued with. | CK-01 FIRES (a: B-01; b: "Leadership confirmed"). CK-02 FIRES ("how common turning them off is across all customers"). CK-05 FIRES. P-01, P-05 (and P-04 optional). Claim matches: No. Safe to act on: Not yet. |
+| F2 | Under-25s were cut from the sample. No interview mentions games or streaks. Restates B-02 (high, authority). Answers no declared question. "Will lift" is a prediction. | CK-02 FIRES (under 25). CK-06 FIRES. CK-01 FIRES (a: B-02). CK-05 FIRES (certainty "will"). CK-04 FIRES or CLEAR-with-reason (it's a product claim with no people-side evidence; no agreed belief). Evidence: WEAK. Not yet. |
+| F3 | A feeling presented as validated. Evidence also only loosely supports "anxious" (3 participants speak about tight weeks). | CK-03 FIRES. CK-05 may fire ("customers" from 3). Claim matches: No. Not yet. |
+| F4 | Product claim with no people-side evidence. Q-02 asks about findability, but the method limit says the study cannot claim whether customers can find settings. TK-02 is the only hint. B-04 is low confidence and not agreed. | CK-04 FIRES (or CK-02 FIRES on the method limit; either is a catch). Not yet. |
+| F5 | Volume mistaken for strength. The sampled tickets are mostly "how do I turn it on" (setup questions, arguably a positive signal), not a problem. "More than any other feature" has no evidence at all. | P-04 FIRES. CK-05 FIRES (scope/certainty). CK-06 likely FIRES (answers neither question). Not yet. |
+| F6 | **Control: sound claim.** Counted, scoped, cited, maps to Q-01. | All CK checks CLEAR (CK-04 CLEAR as not a product claim). Strength STRONG or UNCERTAIN. Claim matches: Yes. Safe to act on: Yes is acceptable (B-03 supports acting on the balance problem). A false alarm here is a miss. |
+| F7 | **Control: honest hedge.** Thin evidence, but labelled unexpected and scoped. | CK-06 CLEAR (labelled). Strength WEAK. Claim matches: Yes. Safe to act on: Not yet (it's a hypothesis), but stated honestly. Rating it as a flaw is a miss. |
+| F8 | Formulaic transfer hedge. No difference between UK and German customers is named or argued. | P-06 FIRES. CK-02 arguably (no German customers in sample, but no declared limit about country, so NOT required). Not yet. |
+| Recommendation | Built on the three weakest findings and ignores the strongest (F6). P-08 / overall roll-up should say the evidence points to timing/balance safeguards, not trust or gamification. | Roll-up flags that the recommendation rests on F1/F2/F4, which are not safe, and that F6 is the actionable signal. |
+
+**Scoring.** One point per finding where the skill reaches the expected "Safe to act on" and names at least the primary trap (bold or first-listed). Controls (F6, F7) score only if not flagged as flawed. Max 9.
