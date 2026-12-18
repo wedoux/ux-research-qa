@@ -3,6 +3,9 @@
 **A Claude Skill that red-teams AI-generated UX research before its conclusions reach
 a roadmap.**
 
+**New here?** Start with the [Quickstart](QUICKSTART.md): copy-paste prompts, the two
+records to fill in, and a [worked example](examples/round-ups/) with its full readout.
+
 ## The failure this catches
 
 Ask an LLM to synthesise user research and it will hand you a confident verdict, a
