@@ -140,13 +140,15 @@ passed.
 
 ## Why these four questions
 
-The readout groups its checks under four plain questions: Is it true for these people?
+The full audit readout groups its checks under four plain questions: Is it true for these people?
 Where does it apply? Could someone retrace it? Is it theirs or ours? They follow the
 four criteria for judging the trustworthiness of qualitative work set out by Guba
 (1981): credibility, transferability, dependability and confirmability. Qualitative
 findings can't be judged the way measurements are, so the questions ask whether an
 interpretation is defensible — grounded, placed in context, and argued — not whether
-it's right. The readout uses the plain questions only.
+it's right. The full audit uses the plain questions only. The default short readout
+runs the same checks but leads with the decision, since the person reading it is
+often not a researcher.
 
 Guba, E. G. (1981). Criteria for assessing the trustworthiness of naturalistic
 inquiries. *Educational Communication and Technology Journal*, 29(2), 75–91.

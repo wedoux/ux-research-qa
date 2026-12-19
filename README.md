@@ -43,8 +43,9 @@ evidence behind it, and it will:
    failure above, mistaking evidence volume for evidence strength, and treating a
    narrowed hypothesis as a solved problem. See
    [`references/pitfalls.md`](references/pitfalls.md).
-4. **Produce a confidence-tiered readout** — STRONG / UNCERTAIN / WEAK, per finding,
-   with what would change the verdict. See [`templates/readout.md`](templates/readout.md).
+4. **Produce a short, decision-first readout** — a plain-language bottom line, then
+   STRONG / UNCERTAIN / WEAK per finding, detail only where a finding fails, and a
+   one-line audit trail per finding. See [`templates/readout.md`](templates/readout.md).
 
 It evaluates reasoning. It does not generate new insight, plan studies, or write
 discussion guides — see [`SKILL.md`](SKILL.md) for the full workflow and scope.
@@ -71,11 +72,26 @@ before the review, and audits the claims against it.
   never as passed.
 - **A readout built around one decision.** Each finding gets two separate judgments —
   how strong the evidence is, and whether the claim matches it (an honest hedge on
-  thin evidence is good practice, not a flaw) — grouped under four plain questions,
-  and ends on **Safe to act on: Yes / Not yet**, with the reason.
+  thin evidence is good practice, not a flaw) — and ends on **Safe to act on: Yes /
+  Not yet**, with the reason. A full per-check audit, grouped under four plain
+  questions, is available on request.
 
 The records are optional. Without them the skill still runs the v1 checks, and tells
 you which v2 checks it couldn't run.
+
+## New in v2.1: fewer false alarms, shorter readouts
+
+- **P-07 (Trust Without Process) fires only when it's the real cause.** It now needs
+  a verdict word (a rating, ranking, comparison or dismissal) with the reasoning
+  missing, and steps aside when another check already explains the gap.
+- **Stricter CK-03 and CK-06.** CK-03 needs validation language from the research
+  itself ("validated", "proven"); "leadership confirmed" is borrowed conviction
+  (CK-01). CK-06 judges a claim's subject as a whole, so a recommendation or a
+  transfer claim doesn't fire drift on one clause.
+- **A readout a non-researcher can read.** Bottom line first, detail only for
+  findings that need work, and every check result kept in a one-line audit trail.
+  The old long form is [`templates/readout-full.md`](templates/readout-full.md), for
+  when you want a full audit.
 
 ## Before / after
 

@@ -191,13 +191,43 @@ reviews describe a UI confusion, not a trust failure — the theme as submitted
 conflates 'confusing' with 'untrustworthy,' and no evidence in the set supports the
 trust framing specifically."
 
-**Detection test:** Try to reconstruct the classification from the stated reasoning
-alone, without seeing the label. If the reasoning is specific enough that you'd arrive
-at the same classification independently, it passed. If the reasoning just restates
-the label in different words, it's an assertion, not an argument. Apply this same test
-to any stated counter-argument: does it explain why the counter-evidence fails to
-overturn the verdict, or does it just acknowledge the counter-evidence exists and move
-on?
+**Fires only when all three hold:**
+1. The material states a **verdict**: a rating or classification (STRONG, high
+   priority, "critical"), a ranking or comparison ("the main reason", "more than any
+   other", "should come first"), or a dismissal of counter-evidence ("INT-06 is an
+   outlier").
+2. The step from evidence to verdict is missing: no reasoning is given, or the
+   reasoning only restates the verdict in other words, or it acknowledges
+   counter-evidence without saying why it fails.
+3. **No other check already names the gap.** P-07 is about a missing step from
+   evidence to verdict, not about missing or stretched evidence.
+
+**Does not fire when** (report the other item instead, and don't also report P-07):
+
+| The real problem | Report instead |
+|---|---|
+| The claim cites no evidence at all | Provenance ("Unsupported claims") and CK-04 or CK-05 |
+| The claim is wider or surer than its evidence | CK-05, P-01 |
+| The claim counts mentions as strength | P-04 |
+| Counter-evidence is listed and never argued with | P-05 |
+| The support is who said it | CK-01 |
+| A feeling or behaviour is called validated | CK-03 |
+| A claim is simply stated as fact, with no verdict word (rating, ranking, comparison or dismissal) | Not P-07. A plain overclaim is CK-05 or P-01. |
+
+So most weak findings do **not** trigger P-07: they fail on evidence, scope or source,
+and those items say so more precisely. If you find P-07 firing on most findings in
+a readout, you are using it as a catch-all; re-check each one against the table.
+
+**Detection test:** Find the verdict word. Then find the sentence that is meant to
+justify it. Try to reconstruct the verdict from that sentence alone, without seeing
+the label. If you'd arrive at the same verdict independently, it passed. If the
+sentence just restates the label, it's an assertion, not an argument — but only
+report P-07 if none of the items in the table above already explains why the verdict
+can't be trusted.
+
+**Apply it to your own readout too.** Every verdict you write (evidence strength,
+"Safe to act on", a dismissed counter-hypothesis) must pass the same reconstruction
+test. This is the main job of P-07: keeping the QA pass itself auditable.
 
 ---
 

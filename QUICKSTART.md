@@ -55,8 +55,8 @@ couldn't run.
 **One finding**
 
 ```
-Use the ux-research-qa skill on finding [F3] only. Give me the full readout for it,
-and tell me what evidence would change the verdict.
+Use the ux-research-qa skill on finding [F3] only. Give me the full audit readout
+for it, and tell me what evidence would change the verdict.
 ```
 
 **After you've revised a finding**
@@ -68,16 +68,20 @@ tell me what changed in the verdict.
 [revised finding]
 ```
 
-**Short version for stakeholders**
+**Full audit**
+
+The default readout is short and written for whoever makes the decision. For the
+long per-check form:
 
 ```
-Summarise the readout as one line per finding: safe to act on (yes / not yet) and
-the reason, in plain words for a product manager.
+Run the ux-research-qa skill and give me the full audit readout.
 ```
 
 ## 5. Read the readout
 
-Start with the roll-up table. For each finding you get:
+Start with the bottom line: it says what you can act on now, in plain words. Then
+the findings that need work, each with what's wrong and what would settle it. For
+each finding you get:
 
 - **Evidence strength:** STRONG, UNCERTAIN or WEAK. This rates the evidence, not
   your writing.
@@ -86,6 +90,9 @@ Start with the roll-up table. For each finding you get:
 - **Checks CK-01 to CK-06:** FIRES, CLEAR or NOT RUN. NOT RUN means an input was
   missing, never that the check passed.
 - **Safe to act on:** Yes or Not yet, with the reason.
+
+Every check result sits in the audit trail at the end. Ask for the "full audit
+readout" if you want the long per-check form.
 
 ## 6. See an example first
 
