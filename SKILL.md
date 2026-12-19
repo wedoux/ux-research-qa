@@ -98,7 +98,11 @@ is a summary, not an evaluation.
 [references/pitfalls.md](references/pitfalls.md) and test every conclusion against
 all eight pitfalls. This is the skill's bundled knowledge base — it's written to be
 self-contained, so read it in full rather than skimming for familiar terms. Note which
-pitfalls fire and which specific text triggered them.
+pitfalls fire and which specific text triggered them. Report each problem under the
+item that names it most precisely: P-07 in particular fires only when a verdict's
+reasoning is missing and no other check already explains the gap (see its "Does not
+fire when" table). A pitfall that fires on almost every finding is a sign it's being
+used as a catch-all.
 
 **Step 5 — CK pass.** Read [references/checks.md](references/checks.md). Run CK-01 to
 CK-06 on every claim under review, against the declarations from Step 0. Each check
@@ -111,12 +115,18 @@ gets exactly one result:
 A check that fires on the part of its input it could see reports FIRES. CLEAR needs
 all of its input. If unsure between CLEAR and NOT RUN, report NOT RUN — a check that
 didn't run is never reported as passed. When CK-05 and P-01 both fire, report both.
+CK-03 and CK-06 have strict triggers; read "Borderline calls" in checks.md before
+firing either on anything but a plain case.
 
 **Step 6 — Produce the readout.** Use
-[templates/readout.md](templates/readout.md) to write up the result: what was
-declared upstream, then for each finding its evidence strength, whether the claim
-matches its evidence, the four questions, and the decision boundary ending in "Safe
-to act on". Recall over precision applies here — a flagged weak conclusion is this
+[templates/readout.md](templates/readout.md) to write up the result. It's written
+for someone who has to make the decision, who may not be a researcher: the bottom
+line first, then what was declared and what couldn't be checked, then detail only
+for findings that need work, a short note on findings that hold up, and a one-line
+audit trail per finding with every check's result. Every finding still gets its
+evidence strength, whether the claim matches its evidence, and "Safe to act on". Use
+[templates/readout-full.md](templates/readout-full.md), the long per-check form,
+only when the user asks for a full audit. Recall over precision applies here — a flagged weak conclusion is this
 skill succeeding, not failing. Never soften a WEAK or UNCERTAIN verdict into
 something more comfortable, and never present a hedge as if it were an argument (see
 P-06 in the pitfalls file for exactly this failure mode). An honestly hedged claim on
@@ -132,8 +142,10 @@ thin evidence is correct practice, not a flaw: say so.
   behind the workflow (why falsification-first, why recall over precision, why weak
   isn't a failure).
 - [templates/readout.md](templates/readout.md) — the output template. Always structure
-  the final readout this way; it's what makes the QA pass auditable rather than just
-  a stated opinion.
+  the final readout this way: short, decision-first, with an audit trail that makes
+  the QA pass auditable rather than just a stated opinion.
+- [templates/readout-full.md](templates/readout-full.md) — the long per-check form,
+  grouped under four plain questions. Use only when the user asks for a full audit.
 - [templates/belief-register.md](templates/belief-register.md) and
   [templates/study-record.md](templates/study-record.md) — blank records for the user
   to fill in. Offer them; never fill them in.

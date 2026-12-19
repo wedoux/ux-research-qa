@@ -9,6 +9,7 @@ to the pitfalls in [pitfalls.md](pitfalls.md); they don't replace them.
 
 - The checks
 - When a check can run
+- Borderline calls: CK-03 and CK-06
 - Clarification: agreement is attributed opinion (CK-01)
 - Worked examples, one that fires and one that stays clear, for each check
 
@@ -28,10 +29,10 @@ sessions. Stakeholder or designer opinion does not count.
 |---|---|---|---|---|
 | CK-01 Borrowed conviction | belief register (claims alone for part b) | (a) A claim restates or depends on a belief rated `high` whose source is `authority`, `proxy` or `own_experience`, and the claim cites no evidence unit that supports it. (b) A claim's support is an attributed opinion ("the PM says", "our founder believes", "stakeholders agree") rather than evidence from participants | The high-confidence belief is backed by `internal_research` or `third_party_study` with a `source_ref`; or the authority is mentioned only as context and the claim cites evidence units | "This confidence comes from who said it, not from evidence." |
 | CK-02 Beyond declared limits | study record `limits` | A claim covers a population, context, method or output listed under `limits.cannot_claim` (e.g. the sample cut bank managers, but a claim states what lenders think; the study was remote-only, but a claim describes home routines as observed) | The claim stays within limits, or is explicitly labelled as a hypothesis for a future study | "This claims more than the study was designed to show." |
-| CK-03 People treated as validated | claims | A claim about **people** (behaviour, need, attitude, feeling) is presented as validated, confirmed or proven; or participants are judged ("good users", "bad participants") | A **product** is checked against a standard ("4 of 5 participants completed checkout") | "This treats what we learned about people as proven. Only a product can be validated." |
+| CK-03 People treated as validated | claims | The claim itself uses validation language (validated, confirmed, proven, verified, established, "the research shows for certain") to present a finding about **people** (behaviour, need, attitude, feeling) as settled by the research; or participants are judged ("good users", "bad participants") | A **product** is checked against a standard ("4 of 5 participants completed checkout"). A person or group is said to have "confirmed" or "agreed" (that is attributed opinion: CK-01 part b). A people claim is stated as plain fact without validation language (that is overreach: CK-05). | "This treats what we learned about people as proven. Only a product can be validated." |
 | CK-04 Product finding without a human story | belief register (for agreed assumptions) | A claim about the **product** (a design should do X, feature Y works) cites no people-side evidence (as defined above) **and** rests on no belief with `agreed_by_all = yes` | Either people-side evidence or an agreed assumption is present | "This product finding has no evidence about people behind it, and no assumption the team agreed to." |
 | CK-05 Scope and certainty inflation | claims + evidence | The claim's scope is wider than its evidence (3 interviewees become "users"), or its certainty is stronger than the evidence type allows (one signal becomes "the cause", a hope becomes "will") | Calibrated wording ("3 of 8 participants", "likely", "in this sample") | "This says more, or says it more surely, than the evidence allows." |
-| CK-06 Drift | study record `questions` | A claim answers none of the declared questions and isn't labelled as an unexpected finding | It maps to at least one question, or is labelled "unexpected finding (not asked)" | "This insight doesn't answer any question the team asked." |
+| CK-06 Drift | study record `questions` | The claim's **subject** answers none of the declared questions (it is about a different behaviour, feature, audience or decision than any question asks about) and it isn't labelled as an unexpected finding | It maps to at least one question, even partly or indirectly; or it is labelled "unexpected finding (not asked)"; or it is a recommendation or transfer claim built on findings that map to a question (judge those findings, not the wrapper) | "This insight doesn't answer any question the team asked." |
 
 **Relationship to the existing pitfalls (P-01 to P-08).** The CK checks add to the pitfalls; they don't replace them.
 - CK-05 overlaps P-01 (headline generality). When both fire, report both, with CK-05 naming the scope or certainty gap.
@@ -56,6 +57,11 @@ allow (such as confidence "medium") as missing.
 A check fires on whatever part of its input it can see. CLEAR needs all of it. When
 unsure between CLEAR and NOT RUN, report NOT RUN, and name what's missing.
 
+A claim "rests on" an agreed belief when the belief is about the same thing the
+claim decides (onboarding speed, for a claim about cutting onboarding screens). The
+claim doesn't have to cite the belief by ID. Whether the belief is strong enough to
+justify the specific decision is a CK-05 question, not CK-04.
+
 CK-04's boundary: people-side evidence makes it CLEAR with or without a belief
 register; with no people-side evidence and no register, it is NOT RUN, never CLEAR.
 No register means you can't know whether an agreed assumption exists: that is NOT
@@ -69,13 +75,47 @@ had what it needed to decide that. NOT RUN is only for missing input.
 P-06, P-07 or P-08 is triggered; P-02 and P-03 leave it open, but a "Yes" to act on
 must say why they don't weaken the decision.
 
-When a check fires, the readout's "What triggered it" cell starts with the check's
-user-facing wording from the table above, then quotes the triggering text.
+When a check fires, the readout explains it in plain words (the user-facing wording
+above is a good start), quotes the triggering text, and names the check ID and the
+declared item at the end.
 
 Name declared items by the IDs the user gave them (B-01, Q-02). Limits have no IDs:
 quote the limit's `cannot_claim` instead. Never invent an ID.
 
 ---
+
+## Borderline calls: CK-03 and CK-06
+
+These two checks are the easiest to fire on thin grounds. When in doubt, the question
+is not "could this be read as a problem?" but "is this the check that names the
+problem?" If another check names it better, report it there and leave this one CLEAR.
+
+**CK-03 fires on the word, not the tone.**
+- It needs validation language applied by the research to a people claim:
+  "validated", "confirmed", "proven", "verified", "established". A confident tone,
+  a missing hedge or a plain statement of fact is CK-05, not CK-03.
+- "Leadership confirmed", "the team agreed", "stakeholders validated it" put the
+  confirmation in someone's mouth. That is CK-01 part (b). CK-03 stays CLEAR unless
+  the claim also says the *research* proved it.
+- One claim can fire both, when it does both: "The study confirmed what the PM
+  suspected: customers feel anxious" fires CK-03 ("study confirmed … feel anxious")
+  and, if the PM's view is the support, CK-01 part (b).
+
+**CK-06 judges the claim's subject, as a whole.**
+- Map the claim's main subject to the questions. If any question is about that
+  subject, it is CLEAR, even when the claim answers it badly (badly is CK-05, P-01
+  or CK-02, not drift).
+- Don't split a claim into clauses and fire on one clause. If a recommendation
+  bundles findings, a cited finding that drifted fires CK-06 under that finding. The
+  recommendation fires CK-06 only if its own main subject answers no question;
+  otherwise it is CLEAR, with a reason such as "its subject maps to Q-01; drift in
+  F2 is reported under F2".
+- A transfer claim ("this will apply to the German launch") is about the same
+  subject as the findings it transfers. Its problem is scope: CK-02 if a limit
+  covers it, P-06 if the hedge is formulaic. CK-06 stays CLEAR.
+- It fires when the subject is plainly elsewhere: a question about why people turn
+  a feature off, and a claim about what a different age group wants from a
+  different feature.
 
 ## Clarification: agreement is attributed opinion (CK-01)
 
@@ -128,6 +168,9 @@ teachers or school groups use the guide.`
   is presented as proven.
 - **Clear.** "6 of 8 participants started a tour without help." The product is
   checked against a standard.
+- **Clear (borderline).** "Visitors feel lost without a map; the curator confirmed
+  this." No validation language from the research; the curator's confirmation is
+  CK-01 part (b), and the unhedged "visitors feel" is CK-05.
 
 ### CK-04 Product finding without a human story
 
@@ -157,3 +200,6 @@ visitors replay a track without help?`
   and isn't labelled as unexpected. *Conflicts with:* Q-01, Q-02.
 - **Clear.** "Unexpected finding (not asked): two participants asked whether the guide
   came in Spanish; worth a question in the next round."
+- **Clear (borderline).** "These tour-choice findings will apply to our new branch
+  museum too." Same subject as Q-01; the problem is transfer (CK-02 or P-06), not
+  drift.
